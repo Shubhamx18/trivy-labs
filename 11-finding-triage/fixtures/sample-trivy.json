@@ -1,0 +1,14 @@
+{
+  "SchemaVersion": 2,
+  "Results": [
+    {
+      "Target": "example-image (alpine 3.x)",
+      "Class": "os-pkgs",
+      "Type": "alpine",
+      "Vulnerabilities": [
+        {"VulnerabilityID": "CVE-EXAMPLE-0001", "PkgName": "libdemo", "InstalledVersion": "1.0", "FixedVersion": "1.1", "Severity": "HIGH"},
+        {"VulnerabilityID": "CVE-EXAMPLE-0002", "PkgName": "libsample", "InstalledVersion": "2.0", "Severity": "LOW"}
+      ]
+    }
+  ]
+}
